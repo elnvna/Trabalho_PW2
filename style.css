@@ -1,0 +1,76 @@
+body{
+font-family: "Iosevka Charon Mono", monospace;
+background:#000;
+margin:0;
+}
+
+header{
+color:rgb(255, 255, 255);
+text-align:center;
+}
+
+footer{
+color:rgb(255, 255, 255);
+text-align:center;
+padding:5px;
+}
+
+main{
+width:100%;
+max-width:1200px;
+margin:auto;
+padding:10px;
+}
+
+.form-section,
+.list-section{
+background:rgb(220, 196, 196);
+padding:20px;
+margin-top:20px;
+border-radius:8px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,select{
+padding:10px;
+font-size:16px;
+font-family: "Iosevka Charon Mono", monospace;
+}
+
+button{
+padding:10px;
+background:#ff0000;
+color:white;
+border:none;
+cursor:pointer;
+font-family: "Iosevka Charon Mono", monospace;
+}
+
+button:hover{
+background:#66cc00;
+}
+
+.disciplina{
+border:1px solid #ccc;
+padding:15px;
+margin-top:10px;
+border-radius:6px;
+}
+
+.progresso{
+height:20px;
+background:#ddd;
+border-radius:5px;
+overflow:hidden;
+margin-top:5px;
+}
+
+.barra{
+height:100%;
+background:#4CAF50;
+}
